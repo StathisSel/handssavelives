@@ -7,15 +7,15 @@ function injectNavbar() {
   nav.className = 'navbar'; nav.id = 'navbar';
   nav.innerHTML = `
     <div class="nav-inner">
-      <a href="../index.html" class="nav-logo">
-        <img src="../images/logo.png" alt="Hands Save Lives" class="nav-logo-img" />
+      <a href="/index.html" class="nav-logo">
+        <img src="/images/logo.png" alt="Hands Save Lives" class="nav-logo-img" />
       </a>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-links" id="navLinks">
         <li>
-          <a href="../index.html">
+          <a href="/index.html">
             <span data-lang="el">Αρχική</span>
             <span data-lang="en">Home</span>
           </a>
@@ -28,26 +28,26 @@ function injectNavbar() {
           </a>
           <ul class="dropdown">
             <li><a href="/pages/upcoming-seminars.html"><span data-lang="el">Διαθέσιμα Σεμινάρια</span><span data-lang="en">Upcoming Seminars</span></a></li>
-            <li><a href="erc-seminars.html">Σεμινάρια ERC</a></li>
-            <li><a href="rti-seminars.html">Σεμινάρια RTI</a></li>
-            <li><a href="first-aid-presentations.html">
+            <li><a href="/pages/erc-seminars.html">Σεμινάρια ERC</a></li>
+            <li><a href="/pages/rti-seminars.html">Σεμινάρια RTI</a></li>
+            <li><a href="/pages/first-aid-presentations.html">
               <span data-lang="el">Παρουσιάσεις Πρώτων Βοηθειών</span>
               <span data-lang="en">First Aid Presentations</span>
             </a></li>
-                    <li><a href="pet-first-aid.html"><span data-lang="el">Πρώτες Βοήθειες σε Ζώα Συντροφιάς</span><span data-lang="en">Pet First Aid</span></a></li>
+                    <li><a href="/pages/pet-first-aid.html"><span data-lang="el">Πρώτες Βοήθειες σε Ζώα Συντροφιάς</span><span data-lang="en">Pet First Aid</span></a></li>
 </ul>
         </li>
-        <li><a href="partnerships.html"><span data-lang="el">Συνεργασίες</span><span data-lang="en">Partnerships</span></a></li>
-        <li><a href="about.html">
+        <li><a href="/pages/partnerships.html"><span data-lang="el">Συνεργασίες</span><span data-lang="en">Partnerships</span></a></li>
+        <li><a href="/pages/about.html">
           <span data-lang="el">Σχετικά</span>
           <span data-lang="en">About</span>
         </a></li>
-        <li><a href="gallery.html">
+        <li><a href="/pages/gallery.html">
           <span data-lang="el">Γκαλερί</span>
           <span data-lang="en">Gallery</span>
         </a></li>
-        <li><a href="ebooks.html">E-books</a></li>
-        <li><a href="contact.html">
+        <li><a href="/pages/ebooks.html">E-books</a></li>
+        <li><a href="/pages/contact.html">
           <span data-lang="el">Επικοινωνία</span>
           <span data-lang="en">Contact</span>
         </a></li>
@@ -63,7 +63,7 @@ function injectFooter() {
   footer.innerHTML = `
     <div class="container footer-inner">
       <div class="footer-brand">
-        <img src="../images/logo.png" alt="Hands Save Lives" class="footer-logo-img" />
+        <img src="/images/logo.png" alt="Hands Save Lives" class="footer-logo-img" />
         <p data-lang="el">Εκπαίδευση που σώζει ζωές.</p>
         <p data-lang="en">Training that saves lives.</p>
       </div>
@@ -72,23 +72,23 @@ function injectFooter() {
         <h4 data-lang="en">Seminars</h4>
         <ul>
           <li><a href="/pages/upcoming-seminars.html"><span data-lang="el">Διαθέσιμα Σεμινάρια</span><span data-lang="en">Upcoming Seminars</span></a></li>
-          <li><a href="erc-seminars.html">ERC</a></li>
-          <li><a href="rti-seminars.html">RTI</a></li>
-          <li><a href="first-aid-presentations.html">
+          <li><a href="/pages/erc-seminars.html">ERC</a></li>
+          <li><a href="/pages/rti-seminars.html">RTI</a></li>
+          <li><a href="/pages/first-aid-presentations.html">
             <span data-lang="el">Παρουσιάσεις Π.Β.</span>
             <span data-lang="en">First Aid Presentations</span>
           </a></li>
-            <li><a href="pet-first-aid.html"><span data-lang="el">Πρώτες Βοήθειες σε Ζώα Συντροφιάς</span><span data-lang="en">Pet First Aid</span></a></li>
+            <li><a href="/pages/pet-first-aid.html"><span data-lang="el">Πρώτες Βοήθειες σε Ζώα Συντροφιάς</span><span data-lang="en">Pet First Aid</span></a></li>
         </ul>
       </div>
       <div class="footer-links">
         <h4 data-lang="el">Σύνδεσμοι</h4>
         <h4 data-lang="en">Links</h4>
         <ul>
-          <li><a href="about.html"><span data-lang="el">Σχετικά</span><span data-lang="en">About</span></a></li>
-          <li><a href="gallery.html"><span data-lang="el">Γκαλερί</span><span data-lang="en">Gallery</span></a></li>
-          <li><a href="contact.html"><span data-lang="el">Επικοινωνία</span><span data-lang="en">Contact</span></a></li>
-          <li><a href="refund-policy.html"><span data-lang="el">Πολιτική Επιστροφών</span><span data-lang="en">Refund Policy</span></a></li>
+          <li><a href="/pages/about.html"><span data-lang="el">Σχετικά</span><span data-lang="en">About</span></a></li>
+          <li><a href="/pages/gallery.html"><span data-lang="el">Γκαλερί</span><span data-lang="en">Gallery</span></a></li>
+          <li><a href="/pages/contact.html"><span data-lang="el">Επικοινωνία</span><span data-lang="en">Contact</span></a></li>
+          <li><a href="/pages/refund-policy.html"><span data-lang="el">Πολιτική Επιστροφών</span><span data-lang="en">Refund Policy</span></a></li>
         </ul>
       </div>
       <div class="footer-social">

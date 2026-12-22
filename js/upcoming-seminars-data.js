@@ -16,6 +16,16 @@ const SEMINAR_TYPES = {
     more: 'erc-seminars.html',
     form: '9tEJnj4lvqghlgVy68Su',
     dateField: 'bls_preferable_seminar'
+  },
+  'pbls-erc': {
+    org: 'ERC',
+    title: { el: 'Παιδιατρική Βασική Υποστήριξη Ζωής & AED (PBLS)', en: 'Pediatric Basic Life Support / AED (PBLS)' },
+    duration: { el: 'Περίπου 4 ώρες', en: 'Approx. 4 hours' },
+    audience: { el: 'Γονείς, παιδαγωγοί, φροντιστές', en: 'Parents, educators, caregivers' },
+    certificate: { el: 'ERC, ισχύς 3 χρόνια', en: 'ERC, valid for 3 years' },
+    more: 'erc-seminars.html',
+    form: 'fMgy6JAB6PoispEG7tUl',
+    dateField: 'pbls_preferable_seminar'
   }
 };
 
@@ -33,6 +43,16 @@ const SEMINARS = [
     place: { el: 'Άργος', en: 'Argos' },
     price: 30,
     formOption: 'Άργος 30 Ιανουαρίου (17:00)',
+    full: false
+  },
+  {
+    id: 'pbls-argos-31-01-2027',
+    type: 'pbls-erc',
+    date: '2027-01-31',
+    time: '12:00',
+    place: { el: 'Άργος', en: 'Argos' },
+    price: 45,
+    formOption: 'Άργος 31 Ιανουαρίου (12:00)',
     full: false
   }
 ];

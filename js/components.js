@@ -27,6 +27,7 @@ function injectNavbar() {
             <span class="chevron">▾</span>
           </a>
           <ul class="dropdown">
+            <li><a href="/pages/upcoming-seminars.html"><span data-lang="el">Διαθέσιμα Σεμινάρια</span><span data-lang="en">Upcoming Seminars</span></a></li>
             <li><a href="erc-seminars.html">Σεμινάρια ERC</a></li>
             <li><a href="rti-seminars.html">Σεμινάρια RTI</a></li>
             <li><a href="first-aid-presentations.html">
@@ -70,6 +71,7 @@ function injectFooter() {
         <h4 data-lang="el">Σεμινάρια</h4>
         <h4 data-lang="en">Seminars</h4>
         <ul>
+          <li><a href="/pages/upcoming-seminars.html"><span data-lang="el">Διαθέσιμα Σεμινάρια</span><span data-lang="en">Upcoming Seminars</span></a></li>
           <li><a href="erc-seminars.html">ERC</a></li>
           <li><a href="rti-seminars.html">RTI</a></li>
           <li><a href="first-aid-presentations.html">

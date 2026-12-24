@@ -19,7 +19,7 @@ const news = fs.readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => {
   const n = { slug, ...JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')) };
   const fail = (m) => { throw new Error(`${f}: ${m}`); };
   if (!/^[a-z0-9-]+$/.test(slug)) fail('το όνομα θέλει μόνο a-z, 0-9 και παύλες');
-  if (!/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d[+-]\d\d:\d\d$/.test(n.published || '')) fail('λάθος ημερομηνία published');
+  if (!/^\d{4}-\d\d-\d\d(T\d\d:\d\d:\d\d[+-]\d\d:\d\d)?$/.test(n.published || '')) fail('λάθος ημερομηνία published');
   if (n.source && !/^https:\/\/www\.facebook\.com\//.test(n.source)) fail('το source πρέπει να είναι σύνδεσμος Facebook');
   for (const k of ['title', 'summary', 'body']) for (const l of ['el', 'en']) if (!n[k]?.[l]?.length) fail(`λείπει το ${k}.${l}`);
   if (n.body.el.length !== n.body.en.length) fail('ελληνικά και αγγλικά δεν έχουν ίδιο αριθμό παραγράφων');

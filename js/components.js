@@ -47,6 +47,7 @@ function injectNavbar() {
           <span data-lang="en">Gallery</span>
         </a></li>
         <li><a href="/pages/ebooks.html">E-books</a></li>
+        <li><a href="/pages/news.html"><span data-lang="el">Νέα</span><span data-lang="en">News</span></a></li>
         <li><a href="/pages/contact.html">
           <span data-lang="el">Επικοινωνία</span>
           <span data-lang="en">Contact</span>
@@ -87,6 +88,7 @@ function injectFooter() {
         <ul>
           <li><a href="/pages/about.html"><span data-lang="el">Σχετικά</span><span data-lang="en">About</span></a></li>
           <li><a href="/pages/gallery.html"><span data-lang="el">Γκαλερί</span><span data-lang="en">Gallery</span></a></li>
+          <li><a href="/pages/news.html"><span data-lang="el">Νέα</span><span data-lang="en">News</span></a></li>
           <li><a href="/pages/contact.html"><span data-lang="el">Επικοινωνία</span><span data-lang="en">Contact</span></a></li>
           <li><a href="/pages/refund-policy.html"><span data-lang="el">Πολιτική Επιστροφών</span><span data-lang="en">Refund Policy</span></a></li>
         </ul>

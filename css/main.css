@@ -176,7 +176,7 @@ span[data-lang].lang-active,a[data-lang].lang-active,h1[data-lang].lang-active,h
 
 /* RESPONSIVE */
 @media(max-width:960px){.footer-inner{grid-template-columns:1fr 1fr}}
-@media(max-width:700px){
+@media(max-width:980px){
   .nav-links{display:none;flex-direction:column;align-items:stretch;position:absolute;top:var(--nav-h);left:0;right:0;background:var(--white);padding:1rem 1.5rem 1.5rem;box-shadow:var(--shadow-lg);gap:0;max-height:calc(100vh - var(--nav-h));overflow-y:auto}
   .nav-links.open{display:flex}
   .nav-links>li>a{color:var(--dark)!important;padding:.75rem 0;border-bottom:1px solid var(--border);font-size:1rem}
@@ -185,6 +185,8 @@ span[data-lang].lang-active,a[data-lang].lang-active,h1[data-lang].lang-active,h
   .dropdown li a{padding:.55rem .75rem;font-size:.9rem}
   .nav-toggle{display:flex}
   .lang-switcher{margin-left:0}
+}
+@media(max-width:700px){
   .hero-stat-strip{flex-direction:column;gap:1.5rem}
   .stat-divider{width:40px;height:1px}
   .stat{padding:0}
@@ -209,7 +211,7 @@ span[data-lang].lang-active,a[data-lang].lang-active,h1[data-lang].lang-active,h
   border-left-color: var(--border);
 }
 /* On mobile: full-width row, no border-left */
-@media (max-width: 700px) {
+@media (max-width: 980px) {
   .lang-switcher-item {
     border-left: none;
     margin-left: 0;

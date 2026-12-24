@@ -59,6 +59,12 @@ Open `js/components.js` — the navbar and footer HTML are in the `injectNavbar(
    </div>
    ```
 
+### Add a news article (Νέα)
+Ένα νέο = ένα σεμινάριο ή δράση που έγινε, με φωτογραφίες από το Facebook.
+1. Photos go in `images/news/<name>/1.jpg, 2.jpg …` (the first is the main one)
+2. Copy a file in `content/news/`, name it `<name>.json`, and fill in the Greek and English text. `published` is the date and time of the Facebook post
+3. Run `node scripts/build-news.js`. It writes `pages/news.html`, one page per article, and the sitemap. Do not edit those pages by hand
+
 ### Update contact info
 Open `pages/contact.html` — all phone, email, and address info is in the "Στοιχεία Επικοινωνίας" section.
 

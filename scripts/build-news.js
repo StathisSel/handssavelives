@@ -54,6 +54,14 @@ const card = (n, lead) => `
 const head = ({ title, desc, canonical, image, type, ld }) => `<!DOCTYPE html>
 <html lang="el">
 <head>
+  <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WGPMPMFL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <!-- End Google Tag Manager -->
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
   <title>${esc(title)} | Hands Save Lives</title>

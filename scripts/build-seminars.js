@@ -29,7 +29,7 @@ const html = list.map((s) => {
         <div class="us-info">
           <div class="us-org">${k.org}</div>
           <h2>${k.title.el}</h2>
-          <p>${longDate(s)}, ώρα ${s.time}, ${s.place.el}. ${s.price ? `Τιμή ${s.price}€ ανά άτομο. ` : ''}Διάρκεια: ${k.duration.el}. Πιστοποιητικό: ${k.certificate.el}. Κοινό: ${k.audience.el}.${s.full ? ' Πλήρες.' : ''}</p>
+          <p>${longDate(s)}, ώρα ${s.time}, ${s.place.el}. Διάρκεια: ${k.duration.el}. Πιστοποιητικό: ${k.certificate.el}. Κοινό: ${k.audience.el}.${s.full ? ' Πλήρες.' : ''}</p>
           ${s.full ? '' : `<a class="us-more" href="?s=${s.id}">Δήλωση συμμετοχής</a>`}
         </div>
       </article>`;
@@ -53,13 +53,7 @@ const ld = {
         '@type': 'Place', name: s.place.el,
         address: { '@type': 'PostalAddress', addressLocality: s.place.el, addressCountry: 'GR' }
       },
-      organizer: { '@type': 'Organization', '@id': SITE + '#organization', name: 'Hands Save Lives', url: SITE },
-      ...(s.price ? {
-        offers: {
-          '@type': 'Offer', price: String(s.price), priceCurrency: 'EUR', url: `${PAGE}?s=${s.id}`,
-          availability: 'https://schema.org/' + (s.full ? 'SoldOut' : 'InStock')
-        }
-      } : {})
+      organizer: { '@type': 'Organization', '@id': SITE + '#organization', name: 'Hands Save Lives', url: SITE }
     };
   })
 };

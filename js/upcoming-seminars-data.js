@@ -36,12 +36,29 @@ const SEMINAR_TYPES = {
    full       = true όταν κλείσουν οι θέσεις */
 const SEMINARS = [
   {
+    id: 'bls-tripoli-21-01-2027',
+    type: 'bls-erc',
+    date: '2027-01-21',
+    time: '17:30',
+    place: { el: 'Τρίπολη', en: 'Tripoli' },
+    formOption: 'Τρίπολη 21 Ιανουαρίου (17:30)',
+    full: false
+  },
+  {
+    id: 'pbls-tripoli-21-01-2027',
+    type: 'pbls-erc',
+    date: '2027-01-21',
+    time: '17:30',
+    place: { el: 'Τρίπολη', en: 'Tripoli' },
+    formOption: 'Τρίπολη 21 Ιανουαρίου (17:30)',
+    full: false
+  },
+  {
     id: 'bls-argos-30-01-2027',
     type: 'bls-erc',
     date: '2027-01-30',
     time: '17:00',
     place: { el: 'Άργος', en: 'Argos' },
-    price: 30,
     formOption: 'Άργος 30 Ιανουαρίου (17:00)',
     full: false
   },
@@ -51,7 +68,6 @@ const SEMINARS = [
     date: '2027-01-31',
     time: '12:00',
     place: { el: 'Άργος', en: 'Argos' },
-    price: 45,
     formOption: 'Άργος 31 Ιανουαρίου (12:00)',
     full: false
   }
